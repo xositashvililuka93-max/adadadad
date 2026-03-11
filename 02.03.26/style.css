@@ -1,0 +1,85 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+main{
+    background-color: whitesmoke
+}
+
+header{
+    background-color: rgb(55, 55, 55);
+    align-items: center;
+    display: flex;
+    gap: 7px;
+}
+
+.logo{
+    color: white;
+    margin-right: 1090px;
+}
+
+header a{
+    text-decoration: none;
+    color: white;
+}
+
+header a:hover{
+    color: bisque;
+}
+
+.container-wrapper{
+    background-color: white;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.container{
+    height: 200px;
+    width: 200px;
+    padding: 25px;
+    box-shadow: 0px 0px 10px rgb(97, 97, 97);
+    border-radius: 7px;
+}
+
+.container:hover{
+    color: rgb(0, 8, 255);
+    transition: 1.1s;
+    box-shadow: 0px 0px 10px rgb(0, 0, 255);
+}
+
+.monthly{
+    opacity: 15%;
+    font: bold;
+    font-size: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.monthly:hover{
+    color: rgb(0, 0, 0);
+    transition: 1.1s;
+    opacity: 100%;
+}
+
+.Yearly{
+    margin: 0;
+    padding: 0;
+    opacity: 15%;
+    font: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 3px;
+    margin-bottom: 3px
+}
+
+.Yearly:hover{
+    transition: 1.1s;
+    color: rgb(0, 0, 0);
+    opacity: 100%;
+}
